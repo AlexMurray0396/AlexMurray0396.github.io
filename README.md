@@ -3,15 +3,15 @@
 ## Professional Experience
 
 [CURRENT] Senior Data Analyst (Reliability)
-[Wise][https://wise.com/]
+[Wise](https://wise.com/)
 August 2025 - Present
 
 Senior Data Analyst (Consultant)
-[Mesh-AI][https://www.mesh-ai.com/]
+[Mesh-AI](https://www.mesh-ai.com/)
 March 2025 - July 2025
 
 Data Analyst (Consultant)
-[BJSS][https://www.consultancy.uk/firms/bjss]
+[BJSS](https://www.consultancy.uk/firms/bjss)
 May 2021 - March 2025
 
 ## Academic Experience
