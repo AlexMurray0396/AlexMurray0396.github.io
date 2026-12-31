@@ -3,7 +3,7 @@
 ## Professional Experience
 
 [CURRENT] Senior Data Analyst \
-[The Dot Collective] (https://www.thedotcollective.co.uk/) \
+[The Dot Collective](https://www.thedotcollective.co.uk/) \
 March 2026 - Present
 
 Senior Data Analyst (Reliability) \
